@@ -1,0 +1,116 @@
+/* .main{ 
+    text-align: center;
+}
+.main input{
+    width:20%;
+    padding:10px;
+}
+button{
+    padding:10px 20px;
+    background-color: red;
+    color:#fff;
+}
+.todoDiv{
+
+    background-color: azure;
+    width:400px;
+    height:400px;
+    box-shadow: 4px 5px 10px black;
+    padding:10;
+    margin:auto;
+}
+li{
+    text-align: justify;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+h1{
+    text-align: center;
+}
+    */
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    body{
+        width:100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #d3d4;
+    }
+    .main{
+    width:600px;
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    background-color: #d32fd3;
+    
+    }
+    .todoHead{
+        display: flex;
+        /* padding: 10px; */
+        border:none;
+        outline:none;
+    }
+    .todoHead input{
+        width: 100%;
+        padding:10px;
+        border:none;
+        outline: none;
+        font-size: 20px;
+    }
+    .todoHead button{
+       
+        padding:10px;
+        border:none;
+        outline: none;
+        font-size: 20px;
+        cursor: pointer;
+    }
+    
+        
+    .singleToDo{
+        display: flex;
+        padding: 10px; 
+        background-color: #f1f1f1;
+        margin-top: 15px;
+    }
+    .singleToDo input{
+        width:100%;
+    /* background: transparent; */
+        border:none;
+        outline: none;
+        font-size: 20px;
+    }
+    .toDoButton{
+        display: flex;
+        background-color: #f1f1f1;
+        
+    }
+    .toDoButton button{
+         
+         padding:10px;
+        border:none;
+        outline: none;
+        font-size: 20px;
+        cursor: pointer;
+    }
+    .counterId{
+        width:70px;
+        height:70px;
+        border-radius: 50%;
+        background-color: aqua;
+         display: flex; 
+         align-items: center; 
+        justify-content: center; 
+        /* flex-direction: column; */
+        gap:5px;
+       
+
+    }
+
